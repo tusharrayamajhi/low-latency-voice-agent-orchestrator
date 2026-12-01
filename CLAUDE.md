@@ -1,6 +1,7 @@
 # Deterministic Voice-Agent Backend Orchestrator
 
 > Role: Agentic AI / Applied AI Engineer · Project 7
+> Build order: 39 of 40 · Status: not started
 
 ## Goal
 Build a low-latency (<500ms TTFT) backend powering phone/voice agents, managing conversational interruptions, fast tool lookups, and structured call-outcome extraction.
